@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="Emplacement photo de la salle d'attente">
+  <rect width="480" height="360" fill="#E9E3D6"/>
+  <rect x="14" y="14" width="452" height="332" fill="none" stroke="#B08847" stroke-width="1.5"/>
+  <path d="M 140 250 L 140 160 L 240 110 L 340 160 L 340 250 M 200 250 L 200 200 L 280 200 L 280 250" fill="none" stroke="#1E4B4A" stroke-width="1.5" stroke-linejoin="round"/>
+  <text x="240" y="310" text-anchor="middle" font-family="Georgia, serif" font-size="19" fill="#1E4B4A">Photo de la salle d'attente</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" role="img" aria-label="Emplacement photo du praticien">
+  <rect width="480" height="600" fill="#E9E3D6"/>
+  <rect x="14" y="14" width="452" height="572" fill="none" stroke="#B08847" stroke-width="1.5"/>
+  <circle cx="240" cy="250" r="62" fill="none" stroke="#1E4B4A" stroke-width="1.5"/>
+  <path d="M 130 430 Q 240 330 350 430" fill="none" stroke="#1E4B4A" stroke-width="1.5"/>
+  <text x="240" y="500" text-anchor="middle" font-family="Georgia, serif" font-size="21" fill="#1E4B4A">Photo du praticien</text>
+</svg>
